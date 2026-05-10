@@ -1,0 +1,14 @@
+# Core libraries
+pandas
+numpy
+scipy
+
+# Machine learning
+scikit-learn
+
+# Natural language processing
+nltk
+
+# Visualization
+matplotlib
+seaborn
